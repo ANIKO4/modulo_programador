@@ -1,0 +1,6 @@
+vnv/
+env/
+nombre-del-entorno/
+__pycache__/
+db.sqlite3
+.vscode/
